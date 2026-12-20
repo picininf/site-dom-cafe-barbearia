@@ -1,14 +1,14 @@
-# Dom Cafe Barbearia - site preview
+# Dom Café Barbearia - site preview
 
-Static site (HTML/CSS/JS), no build.
+Static site (HTML/CSS/JS), no build. Sections: header, hero, services selector, about + gallery, team, plans, booking (summary + WhatsApp), reviews, FAQ, hours and address.
 
 ## Placeholders to resolve
-Prices (R$ XX), exact address, Sunday hours (marked in yellow), real photos, real reviews (with permission). WhatsApp uses the business's own message link from its Instagram bio. Remove the preview banner for the final version.
+Everything marked in yellow: prices (R$ XX), full address, Sunday hours, barber names and photos, plan names and benefits, real reviews (with permission). Remove the preview banner for the final version.
 
 ## Photo credits (Unsplash License; illustrative, not the business's photos)
-- tabitha turner: unsplash photo-1595928642581
-- Skylar Michael: unsplash photo-1583424538664
-- delfina pan: https://unsplash.com/photos/wJoB8D3hnzc
-- Ta Focando: https://unsplash.com/photos/YDOc9F6HUFA
+- tabitha turner: photo-1595928642581
+- Skylar Michael: photo-1583424538664
+- delfina pan: wJoB8D3hnzc
+- Tá Focando: YDOc9F6HUFA
 
 License: https://unsplash.com/license
